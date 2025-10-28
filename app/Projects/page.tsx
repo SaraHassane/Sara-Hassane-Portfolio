@@ -8,6 +8,12 @@ import { MagicButton } from '@/components/ui/MagicButton';
 const Projects = () => {
   const projectItems = [
     {
+      title: "Almasy Bakes",
+      description: "This bakery recipes website, built with Django and styled using HTML, CSS, and JavaScript, allows users to explore recipes and share feedback, while admins manage content through the Django admin panel.",
+      link: "https://github.com/SaraHassane/Almasy-Bakes",
+      imageSrc: "/project1.png",
+    },
+    {
       title: "Tic Tac Toe",
       description: "Built a Tic Tac Toe game using React, highlighting my skills in components, state handling, and responsive design. Includes Player vs. Player mode, real-time win/draw checks, and a restart option.",
       link: "https://github.com/SaraHassane/Tic-Tac-Toe",

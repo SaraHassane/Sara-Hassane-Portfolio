@@ -7,16 +7,16 @@ import { MagicButton } from './ui/MagicButton';
 const Projects = () => {
   const projectItems = [
     {
+      title: "RNÉ JEWELS - Email Marketing Design",
+      description: "A single email design created for RNE Jewels, a modern jewelry brand. The design focuses on elegance, balance, and visual clarity, highlighting the brand’s luxurious aesthetic through refined typography, soft color tones, and a clean layout.",
+      link: "https://www.figma.com/community/file/1564560705530970780",
+      imageSrc: "/RNÉ JEWELS.png",
+    },
+    {
       title: "Almasy Couture – Landing Page",
       description: "An elegant, high-fidelity Figma design blending fashion photography with a clean, modern layout. Features a striking hero, curated men’s and women’s collections, a brand story section, and a cohesive style guide for a polished, consistent look.",
       link: "https://www.figma.com/design/vjLSZJrUP3P1cpfH4Ac1BD/ALMASY-COUTURE-LANDING-PAGE?node-id=1-59&t=2jWbsWDClwZCINmd-1",
       imageSrc: "/ALMASY COUTURE.png",
-    },
-    {
-      title: "Almasy Bakes",
-      description: "This bakery recipes website, built with Django and styled using HTML, CSS, and JavaScript, allows users to explore recipes and share feedback, while admins manage content through the Django admin panel.",
-      link: "https://github.com/SaraHassane/Almasy-Bakes",
-      imageSrc: "/project1.png",
     },
     {
       title: "Almasy Cookies",

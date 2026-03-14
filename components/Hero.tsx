@@ -26,9 +26,9 @@ const Hero = () => {
 
             {/* PARAGRAPH INTRODUCTION*/}
             <div className='xl:pl-7 xl:pt-4 xl:ml-25 text-white text-small font-medium max-w-xl flex flex-col gap-4'>
-              <p>Building Dynamic, Visually Engaging, and User-Friendly Websites.
-                My expertise extends to both developing and designing websites,
-                reflecting my commitment to delivering seamless digital experiences.</p>
+              <p>I specialize in UI/UX design for web and mobile products, where clarity, usability, 
+                and visual hierarchy guide every decision. I’m particularly experienced in designing 
+                high-converting landing pages that communicate value quickly and align user needs with business goals.</p>
               {/* BUTTONS */}
               <div className="pointer-events-auto flex gap-4 ">
                 <a href="#contact">

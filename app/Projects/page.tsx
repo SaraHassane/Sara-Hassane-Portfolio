@@ -8,35 +8,30 @@ import { MagicButton } from '@/components/ui/MagicButton';
 const Projects = () => {
   const projectItems = [
     {
+      title: "RNÉ JEWELS - Email Marketing Design",
+      description: "A single email design created for RNE Jewels, a modern jewelry brand. The design focuses on elegance, balance, and visual clarity, highlighting the brand’s luxurious aesthetic through refined typography, soft color tones, and a clean layout.",
+      link: "https://www.figma.com/community/file/1564560705530970780",
+      imageSrc: "/RNÉ JEWELS.png",
+    },
+    {
+      title: "Almasy Couture – Landing Page",
+      description: "An elegant, high-fidelity Figma design blending fashion photography with a clean, modern layout. Features a striking hero, curated men’s and women’s collections, a brand story section, and a cohesive style guide for a polished, consistent look.",
+      link: "https://www.figma.com/design/vjLSZJrUP3P1cpfH4Ac1BD/ALMASY-COUTURE-LANDING-PAGE?node-id=1-59&t=2jWbsWDClwZCINmd-1",
+      imageSrc: "/ALMASY COUTURE.png",
+    },
+    {
+      title: "Almasy Cookies",
+      description: "An interactive design concept for Almasy Cookies, showcasing a smooth smart prototype animation that brings the brand to life. The project also includes a thumbnail cover and a style guide with consistent colors and typography, making it easy to build upon.",
+      link: "https://www.figma.com/community/file/1540018431585518550",
+      imageSrc: "/ALMASY COOKIES.png",
+    },
+    {
       title: "Almasy Bakes",
       description: "This bakery recipes website, built with Django and styled using HTML, CSS, and JavaScript, allows users to explore recipes and share feedback, while admins manage content through the Django admin panel.",
       link: "https://github.com/SaraHassane/Almasy-Bakes",
       imageSrc: "/project1.png",
     },
-    {
-      title: "Tic Tac Toe",
-      description: "Built a Tic Tac Toe game using React, highlighting my skills in components, state handling, and responsive design. Includes Player vs. Player mode, real-time win/draw checks, and a restart option.",
-      link: "https://github.com/SaraHassane/Tic-Tac-Toe",
-      imageSrc: "/project6.png",
-    },
-    {
-      title: "E-Commerce",
-      description: "Full-stack app for auctions. In this project, I learned to set up frameworks, create models, and implement views. The site allows users to create listings, place bids, and manage a watchlist, with admin controls through Django.",
-      link: "https://github.com/SaraHassane/An-eBay-like-Auction-Site",
-      imageSrc: "/project2.png",
-    },
-    {
-      title: "Social Network Website",
-      description: "Social network website built with Django. The project created a social network where users can post, follow others, and like or edit posts, with features like profile pages and pagination.",
-      link: "https://github.com/SaraHassane/Social-Network-Website",
-      imageSrc: "/project3.png",
-    },
-    {
-      title: "Email Client App",
-      description: "Built an email app with HTML, CSS, and JavaScript, using a REST API for email handling. Users can sign up, log in, and manage emails across inbox, sent, and archive mailboxes.",
-      link: "https://github.com/SaraHassane/Single-page-Web-Application-Email-Client",
-      imageSrc: "/project4.png",
-    },
+  
 
 
   ];

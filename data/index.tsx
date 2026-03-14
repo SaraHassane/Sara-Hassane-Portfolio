@@ -1,10 +1,13 @@
 import { 
     FaCss3Alt, FaFigma, FaHtml5, 
-    FaJs, FaReact, FaPython
+    FaJs
+
 } from "react-icons/fa";
-import{
-    SiDjango
-} from "react-icons/si";
+
+import { 
+    FiFramer 
+} from "react-icons/fi";
+
 import { 
     RiTailwindCssFill 
 } from "react-icons/ri";
@@ -12,7 +15,7 @@ import {
     VscGithubInverted 
 } from "react-icons/vsc";
 
-import { SiNextdotjs, SiTypescript } from "react-icons/si";
+import { SiNextdotjs} from "react-icons/si";
 import { JSX } from "react/jsx-runtime";
 
 export interface Skill {
@@ -21,15 +24,12 @@ export interface Skill {
 }
 
 export const skills: Skill[] = [
+    { name: 'Figma', icon: <FaFigma />},
+    { name: 'Framer', icon: <FiFramer />},
     { name: 'HTML5', icon: <FaHtml5 /> },
     { name: 'CSS3', icon: <FaCss3Alt />},
     { name: 'JavaScript', icon: <FaJs />},
-    { name: 'React', icon: <FaReact /> },
     { name: 'Next.js', icon: <SiNextdotjs />},
-    { name: 'TypeScript', icon: <SiTypescript />},
     { name: 'Tailwind', icon: <RiTailwindCssFill />},
-    { name: 'Python', icon: <FaPython />},
-    { name: 'Django', icon: <SiDjango />},
     { name: 'Git', icon: <VscGithubInverted />},   
-    { name: 'Figma', icon: <FaFigma />},
 ];

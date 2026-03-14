@@ -7,22 +7,22 @@ import { MagicButton } from './ui/MagicButton';
 const Projects = () => {
   const projectItems = [
     {
-      title: "RNÉ JEWELS - Email Marketing Design",
-      description: "A single email design created for RNE Jewels, a modern jewelry brand. The design focuses on elegance, balance, and visual clarity, highlighting the brand’s luxurious aesthetic through refined typography, soft color tones, and a clean layout.",
-      link: "https://www.figma.com/community/file/1564560705530970780",
-      imageSrc: "/RNÉ JEWELS.png",
+      title: "Miss Laverne Extreme Collection - Landing Pgae",
+      description: "The Miss Laverne Extreme landing page blends luxury branding with user-centered design to create an immersive fragrance experience. It tells a compelling brand story while driving engagement and conversions.",
+      link: "https://www.behance.net/gallery/244122653/Miss-Laverne-Extreme-Collection",
+      imageSrc: "/MLEC.png",
     },
     {
-      title: "Almasy Couture – Landing Page",
-      description: "An elegant, high-fidelity Figma design blending fashion photography with a clean, modern layout. Features a striking hero, curated men’s and women’s collections, a brand story section, and a cohesive style guide for a polished, consistent look.",
-      link: "https://www.figma.com/design/vjLSZJrUP3P1cpfH4Ac1BD/ALMASY-COUTURE-LANDING-PAGE?node-id=1-59&t=2jWbsWDClwZCINmd-1",
-      imageSrc: "/ALMASY COUTURE.png",
+      title: "Plantiesta Website",
+      description: "A modern plant website designed with a calm, minimal style that creates a natural and lifestyle-focused feel. Soft green tones, subtle blur effects, and clean typography make browsing plant collections and occasion-based categories feel simple, intuitive, and visually engaging.",
+      link: "https://www.figma.com/community/file/1589770187858448976/plantiesta-website",
+      imageSrc: "/PLANTIESTA.png",
     },
     {
-      title: "Almasy Cookies",
-      description: "An interactive design concept for Almasy Cookies, showcasing a smooth smart prototype animation that brings the brand to life. The project also includes a thumbnail cover and a style guide with consistent colors and typography, making it easy to build upon.",
-      link: "https://www.figma.com/community/file/1540018431585518550",
-      imageSrc: "/ALMASY COOKIES.png",
+      title: "Modern Dessert Editorial Poster Series",
+      description: "A visual poster series exploring desserts through modern editorial composition and bold typography. The project highlights skills in layout systems, color harmony, and image masking while maintaining a consistent, brand-ready design suitable for digital and print.",
+      link: "https://www.figma.com/community/file/1582150870463316434/modern-dessert-editorial-poster-series",
+      imageSrc: "/THUMBNAIL.png",
     },
 
     

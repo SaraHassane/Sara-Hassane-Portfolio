@@ -9,7 +9,7 @@ const TextAnimation: React.FC = () => {
       useEffect(() => {
         if (!typingRef.current) return;
     
-        const roles = ['Frontend Developer', 'Backend Developer', 'UI/UX Designer'];
+        const roles = ['Product Designer', 'UI/UX Designer', 'Frontend Developer'];
         let currentRoleIndex = 0;
         let currentCharIndex = 0;
         let isDeleting = false;
